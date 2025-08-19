@@ -1,0 +1,18 @@
+Assessment Questions
+Lab 1 Assessment:
+
+1. What happens to an object's cost when it transitions from Standard to Standard-IA?
+2. Can you transition directly from Standard to Glacier Deep Archive? Why/why not?
+3. What's the minimum duration an object must stay in Standard-IA?
+
+Lab 2 Assessment:
+
+1. What happens to previous versions when you upload a new version of an object?
+2. How do you permanently delete a specific version of an object?
+3. Why can only the root user enable MFA Delete?
+
+Lab 3 Assessment:
+
+1. What are the prerequisites for setting up CRR?
+2. Do delete markers get replicated by default?
+3. Can you replicate to a bucket in the same region?
