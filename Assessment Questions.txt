@@ -1,0 +1,39 @@
+Assessment Questions
+Lab 1 Assessment:
+
+1. What happens to an object's cost when it transitions from Standard to Standard-IA?
+Ans: Storage cost goes down (from $0.023/GB → $0.0125/GB), but retrieval costs apply when you access the object.
+
+2. Can you transition directly from Standard to Glacier Deep Archive? Why/why not?
+Ans: Yes, you can configure a lifecycle rule to transition directly to Glacier Deep Archive. However, 
+     AWS recommends intermediate transitions, like to IA first, for better flexibility.
+
+3. What's the minimum duration an object must stay in Standard-IA?
+Ans: The minimum duration 30 days. If deleted or moved before 30 days, you will still charged for the full 30 days.
+
+Lab 2 Assessment:
+
+1. What happens to previous versions when you upload a new version of an object?
+Ans: Previous versions remain in the bucket (hidden unless you click the “Show versions” button). 
+     Only the latest version is the default.
+
+2. How do you permanently delete a specific version of an object?
+Ans: By clicking the “Show versions” button, then selecting the specific version, and deleting it.
+
+3. Why can only the root user enable MFA Delete?
+Ans: Because MFA Delete is a highly sensitive security setting, AWS restricts it to the root account
+     to prevent accidental or malicious disabling of protection by other IAM users.
+
+Lab 3 Assessment:
+
+1. What are the prerequisites for setting up CRR?
+Ans: a. Both source and destination buckets exists with versioning enabled.
+     b. Buckets must be in different regions. 
+     c. IAM role with the required replication permissions must exist.
+
+2. Do delete markers get replicated by default?
+Ans: No. Delete markers are not replicated unless you explicitly enabled it in the replication rule.
+
+3. Can you replicate to a bucket in the same region?
+Ans: No, Cross-Region Replication (CRR) can only be used for buckets in different regions. 
+     However, to replicate to buckets in the same region, AWS provides SRR (Same-Region Replication).
